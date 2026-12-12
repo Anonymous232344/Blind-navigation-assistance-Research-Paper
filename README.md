@@ -13,3 +13,10 @@ This notebook contains the template code that was used for performing all the ex
 This notebook contains the template code used for testing the best models.
 ## step-3-exporting-and-benchmarking-models.ipynb
 This notebook contains the template code that was used for exporting the models to various formats and benchmarking them on CPU. 
+## Machine Learning Pipeline for Dataset-1
+<img width="600" height="480" alt="yash-dataset_1_pipeline" src="https://github.com/user-attachments/assets/ab034e18-0eb9-4efa-9ed1-dc0d37e95f68" />
+
+## Machine Learning Pipeline for Dataset-2
+<img width="600" height="480" alt="yash-dataset_2_pipeline" src="https://github.com/user-attachments/assets/3685e432-abd8-4c14-b87c-fe6e77a52fe4" />
+
+
